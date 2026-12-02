@@ -41,15 +41,16 @@ If you are interested in collaborating with me or want to have a chat, always fe
 <div class="scrollable">
 
 <ul>
+    <li>[2026.12] Two papers have been accepted by AAAI 2027. </li>
     <li>[2026.11] One paper has been accepted by KDD 2027. </li>
     <li>[2026.08] Two papers have been accepted by CIKM 2026. </li>
-    <li>[2026.05] One paper have been accepted by ICML 2026 (Spotlight, Top 2.2%). </li>
+    <li>[2026.05] One paper has been accepted by ICML 2026 (Spotlight, Top 2.2%). </li>
     <li>[2026.04] Two papers have been accepted by ACL 2026 (one main, one finding). </li>
     <li>[2026.01] Two papers have been accepted by WWW 2026. </li>
     <li>[2025.09] One paper has been accepted by NeurIPS 2025. </li>
     <li>[2025.08] Two regular papers & one workshop paper have been accepted by CIKM 2025. </li>
     <li>[2025.06] Our tutorial about Spatio-Temporal Data Mining got accepted in SSTD 2025. </li>
-    <li>[2025.06] One article is published on BOC Connect app (中銀商聚). </li>
+    <li>[2025.06] One article was published on BOC Connect app (中銀商聚). </li>
     <li>[2025.05] Two papers have been accepted by KDD 2025.</li>
     <li>[2025.04] One paper has been accepted by IJCAI 2025.</li> 
     <li>[2024.12] One paper has been accepted by AAAI 2025.</li>
