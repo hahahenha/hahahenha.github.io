@@ -23,7 +23,7 @@ author_profile: true
   </li>
   <li>
     TAGR: Task-Adaptive Geo-Semantic Retrieval across Heterogeneous Urban Delivery Tasks<br>
-    Zhi Liu, Yurun Cai, <Strong>Xiao Han</Strong>, Zhi Zheng, Yuran Li, Guojiang Shen, Xiangjie Kong<br>
+    Zhi Liu, Yurun Cai, <Strong>Xiao Han*</Strong>, Zhi Zheng, Yuran Li, Guojiang Shen, Xiangjie Kong<br>
     <em>The Forty-First AAAI Conference on Artificial Intelligence (<Strong>AAAI</Strong>), 2027</em>.<br>
   </li>
   <li>
