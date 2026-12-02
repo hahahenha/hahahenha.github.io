@@ -17,6 +17,16 @@ author_profile: true
 <hr style="margin-top: 8px; margin-bottom: 20px;">
 <ol>
   <li>
+    CM-FTL: Federated Transfer Learning for Cross-Metric Trajectory Similarity Computation in Road Networks,
+    Zhehao Dai, Peilun Yang, Hanchen Wang, <Strong>Xiao Han</Strong>, Wenjie Zhang, Ying Zhang<br>
+    <em>The Forty-First AAAI Conference on Artificial Intelligence (<Strong>AAAI</Strong>), 2027</em>.<br>
+  </li>
+  <li>
+    TAGR: Task-Adaptive Geo-Semantic Retrieval across Heterogeneous Urban Delivery Tasks,
+    Zhi Liu, Yurun Cai, <Strong>Xiao Han</Strong>, Zhi Zheng, Yuran Li, Guojiang Shen, Xiangjie Kong<br>
+    <em>The Forty-First AAAI Conference on Artificial Intelligence (<Strong>AAAI</Strong>), 2027</em>.<br>
+  </li>
+  <li>
     MobiWave: Dispatch-Oriented Graph Wavelets and Drift-Guided Selective Optimization for Autonomous Fleet Rebalancing,
     <Strong>Xiao Han</Strong>, Pinbo Wang, Yuanshao Zhu, Guojiang Shen, Xiangjie Kong<br>
     <em>Thirty-third ACM SIGKDD Conference on Knowledge Discovery and Data Mining (<Strong>KDD</Strong>), Research Track,  2027</em>.<br>
