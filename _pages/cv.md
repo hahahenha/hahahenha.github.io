@@ -42,7 +42,13 @@ redirect_to: "https://www.hahahenha.net/static/CV/CV_HX.pdf"
   <ul>
     <!--I currently serve as an Area Chair for ACM MM 2027, IJCAI 2027 (AI4Science track) and have previously held positions such as Aread Chair (Senior PC) for WSDM 2026, KDD 2026, and KDD 2025; Session Chair for KDD 2026 & KDD2025; Publicity Chair & keynote speaker for CSECS 2026; the Host for ICCNSE 2025. Additionally, I am a Program Committee member for conferences including AAAI, WWW, a reviewer for journals like IEEE TITS, and the recipient of the KDD 2025 Outstanding Reviewer Award.-->
     <li>
-      <strong>Area Chair: ACM MM 2027, IJCAI 2027, WSDM 2027, KDD 2027 (AI4Science Track), KDD 2026 (AI4Science Track), Session Chair: WWW 2026, KDD 2025</strong>, Publicity Chair: CSECS 2026, Host: ICCNSE 2025.
+      <strong>Area Chair: ACM MM 2027, IJCAI 2027, WSDM 2027, KDD 2027 (AI4Science Track), KDD 2026 (AI4Science Track), Session Chair: WWW 2026, KDD 2025</strong>.
+    </li>
+    <li>
+      Publicity Chair: CSECS 2026.
+    </li>
+    <li>
+      Host: ICCNSE 2025.
     </li>
     <li>
       Conference PC Member/Reviewer: KDD 2023-2026, NeurIPS 2024-2025, WWW 2024-2026, IJCAI 2024-2026, AAAI 2024-2025&2027, MM 2026, ECCV 2026, SIGIR 2026, etc.
