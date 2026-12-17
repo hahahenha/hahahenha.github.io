@@ -45,7 +45,7 @@ redirect_to: "https://www.hahahenha.net/static/CV/CV_HX.pdf"
       <strong>Area Chair: ACM MM 2027, IJCAI 2027, WSDM 2027, KDD 2027 (AI4Science Track), KDD 2026 (AI4Science Track)</strong>.
     </li>
     <li>
-      <strong>Session Chair: WWW 2026, KDD 2025</strong>.
+      <strong>Session Chair: WWW 2026, KDD 2026, KDD 2025</strong>.
     </li>
     <li>
       Publicity Chair: CSECS 2026.
